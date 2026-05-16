@@ -1,4 +1,5 @@
 # Hi, I'm Adesh Gaur 👋
+![](https://komarev.com/ghpvc/?username=gauradesh007&color=blue)
 
 Software Development Specialist Advisor with 20+ years of experience in enterprise software development, integration architecture, API ecosystems, and technical leadership.
 
